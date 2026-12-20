@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JMB वस्त्रालय | Clothing Store, चकिया</title>
+<meta name="description" content="JMB वस्त्रालय – ऊचाहरा, शिकारगंज, चकिया। Men, Women, Kids और Winter कलेक्शन। WhatsApp पर ऑर्डर करें।">
+<meta name="theme-color" content="#7a1f2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#7a1f2b;--maroon2:#5a1420;--gold:#c9a24b;--gold2:#e8cf8f;--cream:#fbf7f0;--ink:#241a1c;--mut:#6f6366;--line:#eadfd2;--card:#fff;--ok:#1f8a4c;--bad:#b3261e;--wa:#25d366;--r:16px;--sh:0 6px 20px rgba(60,20,25,.09)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans Devanagari','Poppins',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;font-size:15px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:10px;height:60px}
+.logo{font-family:'Noto Serif Devanagari',serif;font-weight:700;font-size:21px;color:var(--maroon);line-height:1;white-space:nowrap}
+.logo small{display:block;font-family:'Poppins',sans-serif;font-weight:500;font-size:9px;letter-spacing:.22em;color:var(--gold);margin-top:3px}
+nav.dt{display:none;margin-left:auto;gap:4px}
+nav.dt a{padding:8px 12px;border-radius:999px;font-weight:500;font-size:14px;color:var(--ink)}
+nav.dt a:hover,nav.dt a.on{background:#f4e9e1;color:var(--maroon)}
+.hd .sp{margin-left:auto}
+nav.dt~.sp{display:none}
+.ib{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f4e9e1;color:var(--maroon);font-weight:600;font-size:13px}
+.lang{width:auto;padding:0 12px;border-radius:999px}
+.burger{font-size:20px}
+.drawer{position:fixed;inset:0;z-index:60;display:none}
+.drawer.open{display:block}
+.drawer .bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.drawer .pn{position:absolute;right:0;top:0;bottom:0;width:78%;max-width:320px;background:#fff;padding:18px;overflow:auto;box-shadow:-8px 0 30px rgba(0,0,0,.2)}
+.drawer .pn a{display:block;padding:13px 6px;border-bottom:1px solid var(--line);font-weight:500}
+@media(min-width:860px){nav.dt{display:flex}.burger{display:none}.nav-sp{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#5a1420 0%,#7a1f2b 45%,#a23a3f 100%)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.14;background-image:radial-gradient(circle at 20% 30%,#fff 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,#fff 0 2px,transparent 3px);background-size:46px 46px}
+.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;border:2px solid rgba(232,207,143,.45);box-shadow:0 0 0 26px rgba(232,207,143,.08),0 0 0 54px rgba(232,207,143,.05)}
+.hero .in{position:relative;z-index:1;padding:44px 0 52px;max-width:640px}
+.tag{display:inline-block;background:rgba(232,207,143,.18);border:1px solid rgba(232,207,143,.5);color:var(--gold2);padding:4px 12px;border-radius:999px;font-size:12px;letter-spacing:.06em;margin-bottom:14px}
+.hero h1{font-family:'Noto Serif Devanagari',serif;font-size:clamp(30px,7vw,52px);line-height:1.2;margin-bottom:12px}
+.hero h1 span{color:var(--gold2)}
+.hero p{opacity:.92;font-size:16px;margin-bottom:22px;max-width:520px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;transition:.15s}
+.btn:active{transform:scale(.97)}
+.b-gold{background:var(--gold);color:#2a1a05}
+.b-line{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.b-wa{background:var(--wa);color:#073b1b}
+.b-mar{background:var(--maroon);color:#fff}
+.b-ghost{background:#f4e9e1;color:var(--maroon)}
+.b-red{background:#fbe9e7;color:var(--bad)}
+.btn.sm{padding:8px 14px;font-size:13px}
+.btn[disabled]{opacity:.55;pointer-events:none}
+/* sections */
+section.sec{padding:30px 0 6px}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:10px;margin-bottom:14px}
+.sh h2{font-family:'Noto Serif Devanagari',serif;font-size:23px;color:var(--maroon);line-height:1.2}
+.sh h2:after{content:"";display:block;width:44px;height:3px;border-radius:3px;background:var(--gold);margin-top:6px}
+.sh a{font-size:13px;font-weight:600;color:var(--maroon);white-space:nowrap}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:8px 15px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500}
+.chip.on{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column;border:1px solid #f1e8dd}
+.ph{position:relative;aspect-ratio:3/4;background:linear-gradient(135deg,#f4e9e1,#efe2d6);cursor:pointer;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.noimg{position:absolute;inset:0;display:grid;place-items:center;color:#c9b8a8;font-size:12px;text-align:center;padding:10px}
+.badge{position:absolute;left:8px;top:8px;background:var(--maroon);color:#fff;font-size:11px;padding:3px 9px;border-radius:999px;font-weight:600}
+.badge.out{background:#555}
+.cb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.cb h3{font-size:14.5px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.price{font-weight:700;font-size:17px;color:var(--maroon);font-family:'Poppins',sans-serif}
+.szs{font-size:12px;color:var(--mut)}
+.cb .btn{margin-top:auto;width:100%;padding:10px;font-size:13.5px}
+.empty{background:#fff;border:1.5px dashed var(--line);border-radius:var(--r);padding:34px 18px;text-align:center;color:var(--mut)}
+.empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+/* cat tiles */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:700px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{border-radius:var(--r);padding:20px 14px;color:#fff;font-family:'Noto Serif Devanagari',serif;font-weight:700;font-size:19px;min-height:92px;display:flex;align-items:end;box-shadow:var(--sh)}
+.tile small{display:block;font-family:'Poppins',sans-serif;font-weight:500;font-size:11px;opacity:.85;letter-spacing:.08em}
+.t0{background:linear-gradient(135deg,#7a1f2b,#a23a3f)}.t1{background:linear-gradient(135deg,#8a5a12,#c9a24b)}.t2{background:linear-gradient(135deg,#1f5a4a,#3f8f77)}.t3{background:linear-gradient(135deg,#2b3a6b,#5468b0)}
+/* contact */
+.contact{margin-top:34px;background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:22px;display:grid;gap:16px;border:1px solid #f1e8dd}
+@media(min-width:700px){.contact{grid-template-columns:1fr auto;align-items:center}}
+.contact h2{font-family:'Noto Serif Devanagari',serif;color:var(--maroon);margin-bottom:6px}
+.contact p{color:var(--mut);margin-top:3px}
+footer{margin-top:40px;background:var(--maroon2);color:#f3e6d8;padding:30px 0 90px}
+footer .logo{color:var(--gold2);font-size:24px}
+footer p{margin-top:8px;font-size:14px}
+footer .cp{margin-top:18px;font-size:12px;opacity:.65;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.fab{position:fixed;right:16px;bottom:16px;z-index:45;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.fab svg{width:30px;height:30px;fill:#fff}
+/* modal */
+.modal{position:fixed;inset:0;z-index:70;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.55)}
+.modal.open{display:flex}
+.mbox{background:#fff;width:100%;max-width:880px;max-height:94vh;overflow:auto;border-radius:22px 22px 0 0;position:relative;animation:up .2s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:.5}to{transform:none;opacity:1}}
+@media(min-width:800px){.modal{align-items:center}.mbox{border-radius:22px}.pd{display:grid;grid-template-columns:1fr 1fr}}
+.mx{position:absolute;right:10px;top:10px;z-index:3;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.2);font-size:18px}
+.gal .big{aspect-ratio:3/4;background:#f4e9e1}
+.gal .big img{width:100%;height:100%;object-fit:cover}
+.gal .th{display:flex;gap:8px;padding:8px}
+.gal .th img{width:56px;height:70px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer}
+.gal .th img.on{border-color:var(--maroon)}
+.pi{padding:18px 18px 22px;display:flex;flex-direction:column;gap:12px}
+.pi h2{font-size:21px;line-height:1.3}
+.pi .price{font-size:26px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{padding:4px 11px;border-radius:999px;border:1px solid var(--line);font-size:13px;background:#fff}
+.pill.ok{color:var(--ok);border-color:#bfe3cd;background:#effaf3}
+.pill.no{color:var(--bad);border-color:#f2c4c0;background:#fdf1f0}
+.lbl{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin-bottom:5px;font-weight:600}
+.desc{white-space:pre-line;color:#4a3f42}
+/* admin */
+.adm{padding:22px 0 30px}
+.panel{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:18px;border:1px solid #f1e8dd;margin-bottom:16px}
+.panel h2,.panel h3{font-family:'Noto Serif Devanagari',serif;color:var(--maroon);margin-bottom:10px}
+.tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+.tab{padding:10px 18px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:600;white-space:nowrap}
+.tab.on{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+.f{display:grid;gap:12px}
+.f label{display:grid;gap:5px;font-weight:600;font-size:13.5px}
+.f input[type=text],.f input[type=number],.f input[type=email],.f input[type=password],.f select,.f textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-weight:400;font-size:15px}
+.f input:focus,.f textarea:focus,.f select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.row2{display:grid;gap:12px}
+@media(min-width:600px){.row2{grid-template-columns:1fr 1fr}}
+.chk{display:flex;align-items:center;gap:10px;font-weight:500!important}
+.chk input{width:20px;height:20px;accent-color:var(--maroon)}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick .chip{cursor:pointer;user-select:none}
+.imgs{display:flex;flex-wrap:wrap;gap:10px}
+.im{position:relative;width:92px;height:116px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.im img{width:100%;height:100%;object-fit:cover}
+.im button{position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:13px}
+.im i{position:absolute;left:4px;bottom:4px;background:var(--gold);color:#2a1a05;font-style:normal;font-size:10px;padding:1px 6px;border-radius:999px;font-weight:600}
+.add{width:92px;height:116px;border:2px dashed var(--gold);border-radius:12px;display:grid;place-items:center;text-align:center;color:var(--maroon);font-size:12px;font-weight:600;cursor:pointer;background:#fffaf0}
+.add b{display:block;font-size:26px;line-height:1}
+.lr{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.lr:last-child{border:0}
+.lr img,.lr .nt{width:54px;height:68px;border-radius:10px;object-fit:cover;background:#f4e9e1;flex:none}
+.lr .meta{flex:1;min-width:140px}
+.lr .meta b{display:block;line-height:1.3}
+.lr .meta span{font-size:12px;color:var(--mut)}
+.pe{display:flex;gap:6px;align-items:center}
+.pe input{width:92px;padding:8px;border:1.5px solid var(--line);border-radius:10px}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.note{background:#fff8e6;border:1px solid #f0dca6;color:#6b4e00;border-radius:12px;padding:12px 14px;font-size:14px}
+.note.err{background:#fdf1f0;border-color:#f2c4c0;color:#8a1c14}
+.steps{display:grid;gap:10px;margin-top:10px}
+.steps li{margin-left:20px}
+pre.code{background:#2a1a1d;color:#f3e6d8;padding:12px;border-radius:12px;overflow:auto;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:8px 0}
+code{background:#f4e9e1;padding:1px 6px;border-radius:6px;font-size:13px}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:90;max-width:92%;background:#2a1a1d;color:#fff;padding:12px 18px;border-radius:14px;font-size:14px;display:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.toast.show{display:block}
+.toast.bad{background:var(--bad)}
+.spin{padding:40px;text-align:center;color:var(--mut)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="drawer" id="drawer"><div class="bg" data-act="closeMenu"></div><div class="pn" id="drawerPn"></div></div>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   JMB वस्त्रालय – सेटिंग्स (Settings)
+   Firebase का config यहाँ पेस्ट करें (guide देखें). खाली रहने पर साइट चलेगी
+   लेकिन products सेव/दिखेंगे नहीं.
+   ============================================================ */
+const FIREBASE_CONFIG = {
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  appId: ""
+};
+const STORE = {
+  nameHi: "JMB वस्त्रालय",
+  address: "ऊचाहरा, शिकारगंज, चकिया",
+  mobile: "9794884706",
+  wa: "919794884706"
+};
+</script>
+
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const configured=!!(FIREBASE_CONFIG.apiKey&&FIREBASE_CONFIG.projectId);
+const S={lang:localStorage.getItem('jmb_lang')||'hi',products:[],cats:[],ready:false,loadErr:'',user:null,authReady:false,
+  adminTab:'products',editId:null,form:null,adminQ:'',catQ:'',openId:null};
+let fb=null;
+const L=(hi,en)=>S.lang==='hi'?hi:en;
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'₹'+Number(n||0).toLocaleString('en-IN');
+const WA_SVG='<svg viewBox="0 0 32 32" width="18" height="18" fill="currentColor"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.500 5.800 1.500 6.900 0 12.500-5.600 12.500-12.500S22.900 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.200-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.300 10.300 0 1 1 9.100 5.100zm5.700-7.700c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.400 8.400 0 0 1-4.200-3.700c-.3-.5.300-.5.900-1.600.1-.2.100-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700c0 1.600 1.200 3.200 1.300 3.400s2.300 3.500 5.600 4.900c2 .9 2.800.9 3.800.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg>';
+const FAB_SVG=WA_SVG.replace('width="18" height="18"','width="30" height="30"');
+
+function toast(msg,bad){const t=$('#toast');t.textContent=msg;t.className='toast show'+(bad?' bad':'');clearTimeout(toast.h);toast.h=setTimeout(()=>t.className='toast',bad?6000:2800);}
+
+/* ---------- WhatsApp ---------- */
+function waUrl(text){return 'https://wa.me/'+STORE.wa+'?text='+encodeURIComponent(text);}
+function productLink(id){const u=new URL(location.href);u.hash='';u.search='?p='+id;return u.toString();}
+function waProduct(p){
+  const msg='नमस्ते '+STORE.nameHi+',\nमुझे यह प्रोडक्ट चाहिए / I want this product:\n\n'+
+  'प्रोडक्ट / Product: '+p.name+'\nकीमत / Price: '+money(p.price)+'\nफोटो/लिंक / Link: '+productLink(p.id)+'\n\n'+
+  'कृपया उपलब्धता और साइज़ बताएं। (Please share availability & sizes.)';
+  return waUrl(msg);
+}
+const waContact=()=>waUrl('नमस्ते '+STORE.nameHi+', मुझे कुछ जानकारी चाहिए। / Hello, I have an enquiry.');
+
+/* ---------- Data helpers ---------- */
+const catName=c=>S.lang==='hi'?(c.nameHi||c.nameEn):(c.nameEn||c.nameHi);
+const catById=id=>S.cats.find(c=>c.id===id);
+const prodsIn=id=>S.products.filter(p=>(p.cats||[]).includes(id));
+const newest=()=>S.products.slice().sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+const DEFAULT_CATS=[
+ ['men','पुरुष कलेक्शन','Men Collection'],['women','महिला कलेक्शन','Women Collection'],['kids','बच्चों का कलेक्शन','Kids Collection'],
+ ['jeans','जीन्स','Jeans'],['shirts','शर्ट','Shirts'],['tshirts','टी-शर्ट','T-Shirts'],['pants','पैंट','Pants'],
+ ['jackets','जैकेट','Jackets'],['sweaters','स्वेटर','Sweaters'],['winter','विंटर कलेक्शन','Winter Collection']];
+const SIZE_GROUPS=[['S','M','L','XL','XXL','XXXL'],['28','30','32','34','36','38','40'],['0-1Y','1-2Y','2-3Y','3-4Y','4-5Y','6-7Y','8-9Y','10-11Y'],['Free Size']];
+
+/* ---------- Firebase ---------- */
+async function initFB(){
+  if(!configured){S.ready=true;S.authReady=true;route();return;}
+  try{
+    const V='10.14.1',B='https://www.gstatic.com/firebasejs/'+V+'/';
+    const [app,fs,au]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-firestore.js'),import(B+'firebase-auth.js')]);
+    const a=app.initializeApp(FIREBASE_CONFIG);
+    fb={fs,au,db:fs.getFirestore(a),auth:au.getAuth(a)};
+    au.onAuthStateChanged(fb.auth,u=>{S.user=u;S.authReady=true;if(curRoute().r==='admin')render();});
+    fs.onSnapshot(fs.collection(fb.db,'categories'),snap=>{
+      S.cats=snap.docs.map(d=>({id:d.id,...d.data()})).sort((x,y)=>(x.order||0)-(y.order||0));
+      S.catsReady=true;afterData();},e=>dataErr(e));
+    fs.onSnapshot(fs.collection(fb.db,'products'),snap=>{
+      S.products=snap.docs.map(d=>({id:d.id,...d.data()}));S.ready=true;afterData();
+      const q=new URLSearchParams(location.search).get('p');
+      if(q&&!afterData.deep){afterData.deep=true;if(S.products.find(p=>p.id===q))openProduct(q);}
+    },e=>dataErr(e));
+  }catch(e){S.ready=true;S.authReady=true;S.loadErr=L('Firebase कनेक्ट नहीं हो पाया। इंटरनेट और config जांचें।','Could not connect to Firebase. Check internet and config.')+' ('+(e.code||e.message)+')';route();}
+}
+function dataErr(e){S.ready=true;S.loadErr=(e.code==='permission-denied')?L('डेटा पढ़ने की अनुमति नहीं है। Firestore Rules जांचें (guide देखें)।','Permission denied reading data. Check Firestore Rules.'):L('डेटा लोड नहीं हो पाया: ','Could not load data: ')+(e.code||e.message);render();}
+function afterData(){S.loadErr='';const r=curRoute().r;if(r==='admin'){if(!S.form)render();else softAdmin();}else render();}
+function errMsg(e){
+  const c=e&&e.code||'';
+  const m={'permission-denied':L('अनुमति नहीं है। सही Admin email से लॉगिन करें और Firestore Rules जांचें।','Permission denied. Log in with the admin email and check Firestore Rules.'),
+  'auth/invalid-credential':L('Email या Password गलत है।','Wrong email or password.'),'auth/wrong-password':L('Password गलत है।','Wrong password.'),
+  'auth/user-not-found':L('यह Email रजिस्टर नहीं है।','This email is not registered.'),'auth/invalid-email':L('Email सही नहीं है।','Invalid email.'),
+  'auth/too-many-requests':L('बहुत ज़्यादा कोशिश हुईं। कुछ देर बाद दोबारा करें।','Too many attempts. Try again later.'),
+  'auth/network-request-failed':L('इंटरनेट नहीं है।','No internet connection.'),'unavailable':L('इंटरनेट/सर्वर उपलब्ध नहीं।','Network or server unavailable.'),
+  'resource-exhausted':L('Firebase की free limit पूरी हो गई।','Firebase free quota exhausted.')};
+  return m[c]||((e&&e.message)||L('कुछ गलत हुआ।','Something went wrong.'));
+}
+
+/* ---------- Routing ---------- */
+function curRoute(){const h=location.hash.replace(/^#\/?/,'');const p=h.split('/');
+  if(p[0]==='admin')return{r:'admin'};if(p[0]==='cat')return{r:'cat',id:p[1]};if(p[0]==='all')return{r:'all'};if(p[0]==='contact')return{r:'home',scroll:'contact'};return{r:'home'};}
+function route(){render();const r=curRoute();if(r.scroll){setTimeout(()=>{const e=$('#contact');e&&e.scrollIntoView({behavior:'smooth'});},60);}else window.scrollTo(0,0);}
+window.addEventListener('hashchange',()=>{closeMenu();route();});
+
+/* ---------- Layout ---------- */
+function navLinks(){
+  const r=curRoute();
+  const a=(h,t,on)=>'<a href="'+h+'"'+(on?' class="on"':'')+'>'+t+'</a>';
+  const c=id=>{const x=catById(id);return x?catName(x):({men:L('पुरुष','Men'),women:L('महिला','Women'),kids:L('बच्चे','Kids'),winter:L('विंटर','Winter')})[id];};
+  return a('#/',L('होम','Home'),r.r==='home'&&!r.scroll)+a('#/cat/men',c('men'),r.id==='men')+a('#/cat/women',c('women'),r.id==='women')+
+   a('#/cat/kids',c('kids'),r.id==='kids')+a('#/cat/winter',c('winter'),r.id==='winter')+a('#/all',L('सभी प्रोडक्ट','All Products'),r.r==='all')+a('#/contact',L('संपर्क','Contact'),false);
+}
+function header(){
+  return '<header><div class="wrap hd"><a href="#/" class="logo">'+STORE.nameHi+'<small>CLOTHING STORE</small></a>'+
+  '<nav class="dt">'+navLinks()+'</nav><span class="sp"></span>'+
+  '<button class="ib lang" data-act="lang" aria-label="Language">'+(S.lang==='hi'?'EN':'हिं')+'</button>'+
+  '<a class="ib" style="background:var(--wa);color:#fff" href="'+waContact()+'" target="_blank" rel="noopener" aria-label="WhatsApp">'+WA_SVG+'</a>'+
+  '<button class="ib burger" data-act="menu" aria-label="Menu">☰</button></div></header>';
+}
+function footer(){
+  return '<footer><div class="wrap"><div class="logo">'+STORE.nameHi+'</div>'+
+  '<p>📍 '+L('पता','Address')+': '+STORE.address+'</p><p>📞 '+L('मोबाइल','Mobile')+': <a href="tel:+91'+STORE.mobile+'">'+STORE.mobile+'</a></p>'+
+  '<div class="btns" style="margin-top:14px"><a class="btn b-wa" href="'+waContact()+'" target="_blank" rel="noopener">'+WA_SVG+' '+L('WhatsApp पर संपर्क करें','Contact on WhatsApp')+'</a></div>'+
+  '<div class="cp"><span>© '+new Date().getFullYear()+' '+STORE.nameHi+'. '+L('सर्वाधिकार सुरक्षित','All rights reserved')+'.</span><a href="#/admin">Admin</a></div></div></footer>'+
+  '<a class="fab" href="'+waContact()+'" target="_blank" rel="noopener" aria-label="WhatsApp">'+FAB_SVG+'</a>';
+}
+function render(){
+  const r=curRoute();let body='';
+  if(r.r==='admin')body=adminView();
+  else if(r.r==='cat')body=catalogView(r.id);
+  else if(r.r==='all')body=catalogView(null);
+  else body=homeView();
+  $('#app').innerHTML=header()+'<main>'+body+'</main>'+footer();
+  $('#drawerPn').innerHTML='<div class="logo" style="margin-bottom:10px">'+STORE.nameHi+'</div>'+navLinks()+
+    '<a href="#/admin">🔐 Admin</a>';
+  document.title=STORE.nameHi+' | Clothing Store, चकिया';
+  if(r.r==='admin')bindAdmin();
+  if(r.r==='cat'||r.r==='all')bindCatalog();
+}
+
+/* ---------- Product UI ---------- */
+function card(p){
+  const out=p.status==='out';
+  return '<article class="card"><div class="ph" data-open="'+esc(p.id)+'">'+
+   (p.thumb?'<img loading="lazy" alt="'+esc(p.name)+'" src="'+esc(p.thumb)+'">':'<div class="noimg">'+L('फोटो जल्द','Photo soon')+'</div>')+
+   (out?'<span class="badge out">'+L('स्टॉक में नहीं','Out of stock')+'</span>':(p.featured?'<span class="badge">⭐ '+L('खास','Featured')+'</span>':''))+
+   '</div><div class="cb"><h3 data-open="'+esc(p.id)+'">'+esc(p.name)+'</h3><div class="price">'+money(p.price)+'</div>'+
+   (p.sizes&&p.sizes.length?'<div class="szs">'+L('साइज़','Size')+': '+esc(p.sizes.join(', '))+'</div>':'')+
+   '<a class="btn b-wa" href="'+waProduct(p)+'" target="_blank" rel="noopener">'+WA_SVG+' '+L('WhatsApp ऑर्डर','Order on WhatsApp')+'</a></div></article>';
+}
+function grid(list,emptyMsg){
+  if(!list.length)return '<div class="empty"><b>'+(emptyMsg||L('अभी कोई प्रोडक्ट नहीं','No products yet'))+'</b>'+L('जल्द ही नए कपड़े जुड़ेंगे।','New clothes coming soon.')+'</div>';
+  return '<div class="grid">'+list.map(card).join('')+'</div>';
+}
+function statusBanner(){
+  if(!configured)return '<div class="wrap" style="padding-top:16px"><div class="note">⚙️ '+L('स्टोर अभी Firebase से जुड़ा नहीं है, इसलिए प्रोडक्ट नहीं दिख रहे। <a href="#/admin"><b>Admin पेज</b></a> पर setup guide देखें।','The store is not connected to Firebase yet, so no products can show. See the setup guide on the <a href="#/admin"><b>Admin page</b></a>.')+'</div></div>';
+  if(S.loadErr)return '<div class="wrap" style="padding-top:16px"><div class="note err">⚠️ '+esc(S.loadErr)+'</div></div>';
+  return '';
+}
+function section(title,link,list,emptyMsg){
+  return '<section class="sec"><div class="wrap"><div class="sh"><h2>'+title+'</h2>'+(link?'<a href="'+link+'">'+L('सभी देखें','View all')+' →</a>':'')+'</div>'+
+   (S.ready?grid(list.slice(0,8),emptyMsg):'<div class="spin">'+L('लोड हो रहा है…','Loading…')+'</div>')+'</div></section>';
+}
+function homeView(){
+  let h='<section class="hero"><div class="wrap"><div class="in"><span class="tag">✦ '+L('चकिया का भरोसेमंद वस्त्रालय','Trusted clothing store of Chakia')+'</span>'+
+   '<h1>'+L('स्टाइल जो <span>आपके बजट</span> में','Style that fits <span>your budget</span>')+'</h1>'+
+   '<p>'+L('JMB वस्त्रालय में आपका स्वागत है! पुरुष, महिला और बच्चों के लिए बेहतरीन कपड़े – सही दाम, अच्छी क्वालिटी। पसंद करें और WhatsApp पर ऑर्डर करें।','Welcome to JMB वस्त्रालय! Quality clothes for men, women and kids at fair prices. Pick your favourite and order on WhatsApp.')+'</p>'+
+   '<div class="btns"><a class="btn b-gold" href="#/all">'+L('खरीदारी करें','Shop Now')+' →</a><a class="btn b-line" href="'+waContact()+'" target="_blank" rel="noopener">'+WA_SVG+' WhatsApp</a></div></div></div></section>';
+  h+=statusBanner();
+  if(S.cats.length){
+    h+='<section class="sec"><div class="wrap"><div class="sh"><h2>'+L('कैटेगरी','Categories')+'</h2></div><div class="tiles">'+
+     S.cats.slice(0,8).map((c,i)=>'<a class="tile t'+(i%4)+'" href="#/cat/'+esc(c.id)+'"><div>'+esc(catName(c))+'<small>'+esc(S.lang==='hi'?c.nameEn||'':c.nameHi||'')+'</small></div></a>').join('')+'</div>'+
+     '<div class="chips">'+S.cats.map(c=>'<a class="chip" href="#/cat/'+esc(c.id)+'">'+esc(catName(c))+'</a>').join('')+'</div></div></section>';
+  }
+  h+=section('⭐ '+L('खास प्रोडक्ट','Featured Products'),'#/all',S.products.filter(p=>p.featured),L('अभी कोई खास प्रोडक्ट नहीं','No featured products yet'));
+  h+=section('🆕 '+L('नए आगमन','New Arrivals'),'#/all',newest());
+  [['men',L('पुरुष कलेक्शन','Men\'s Collection')],['women',L('महिला कलेक्शन','Women\'s Collection')],['kids',L('बच्चों का कलेक्शन','Kids Collection')],['winter',L('विंटर कलेक्शन','Winter Collection')]].forEach(x=>{
+    const c=catById(x[0]);const list=prodsIn(x[0]);
+    if(S.ready&&!list.length)return;
+    h+=section(c?esc(catName(c)):x[1],'#/cat/'+x[0],list);
+  });
+  h+='<div class="wrap"><div class="contact" id="contact"><div><h2>'+L('संपर्क करें','Contact Us')+'</h2><p>📍 '+STORE.address+'</p><p>📞 '+STORE.mobile+'</p><p>'+L('कोई भी कपड़ा पसंद आए तो WhatsApp करें – हम तुरंत जवाब देंगे।','Like something? Message us on WhatsApp – we reply quickly.')+'</p></div>'+
+   '<div class="btns"><a class="btn b-wa" href="'+waContact()+'" target="_blank" rel="noopener">'+WA_SVG+' '+L('WhatsApp करें','WhatsApp Us')+'</a><a class="btn b-ghost" href="tel:+91'+STORE.mobile+'">📞 '+L('कॉल करें','Call')+'</a></div></div></div>';
+  return h;
+}
+function catalogView(id){
+  const c=id?catById(id):null;
+  const title=id?(c?esc(catName(c)):L('कैटेगरी','Category')):L('सभी प्रोडक्ट','All Products');
+  return statusBanner()+'<section class="sec"><div class="wrap"><div class="sh"><h2>'+title+'</h2></div>'+
+   '<div class="f"><input type="text" id="q" placeholder="🔍 '+L('प्रोडक्ट खोजें…','Search products…')+'" style="padding:12px;border:1.5px solid var(--line);border-radius:12px;width:100%"></div>'+
+   '<div class="chips"><a class="chip'+(!id?' on':'')+'" href="#/all">'+L('सभी','All')+'</a>'+S.cats.map(x=>'<a class="chip'+(x.id===id?' on':'')+'" href="#/cat/'+esc(x.id)+'">'+esc(catName(x))+'</a>').join('')+'</div>'+
+   '<div id="grid">'+(S.ready?'':'<div class="spin">'+L('लोड हो रहा है…','Loading…')+'</div>')+'</div></div></section>';
+}
+function bindCatalog(){
+  const id=curRoute().id||null;
+  const fill=()=>{if(!S.ready)return;const q=($('#q').value||'').trim().toLowerCase();
+    let list=id?prodsIn(id):S.products;list=list.slice().sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+    if(q)list=list.filter(p=>(p.name+' '+(p.desc||'')).toLowerCase().includes(q));
+    $('#grid').innerHTML=grid(list,q?L('कोई प्रोडक्ट नहीं मिला','No product found'):null);};
+  $('#q').addEventListener('input',fill);fill();
+}
+
+/* ---------- Product modal ---------- */
+async function openProduct(id){
+  const p=S.products.find(x=>x.id===id);if(!p)return;
+  S.openId=id;
+  const draw=(imgs)=>{
+    const list=imgs&&imgs.length?imgs:(p.thumb?[p.thumb]:[]);
+    const cats=(p.cats||[]).map(catById).filter(Boolean);
+    $('#mbox').innerHTML='<button class="mx" data-act="closeModal" aria-label="Close">✕</button><div class="pd"><div class="gal"><div class="big">'+
+     (list[0]?'<img id="bigimg" alt="'+esc(p.name)+'" src="'+esc(list[0])+'">':'<div class="noimg">'+L('फोटो जल्द','Photo soon')+'</div>')+'</div>'+
+     (list.length>1?'<div class="th">'+list.map((s,i)=>'<img data-th="'+i+'" class="'+(i?'':'on')+'" src="'+esc(s)+'">').join('')+'</div>':'')+'</div>'+
+     '<div class="pi"><h2>'+esc(p.name)+'</h2><div class="price">'+money(p.price)+'</div>'+
+     '<div class="pills"><span class="pill '+(p.status==='out'?'no':'ok')+'">'+(p.status==='out'?L('स्टॉक में नहीं','Out of stock'):L('उपलब्ध','In stock'))+'</span>'+cats.map(c=>'<span class="pill">'+esc(catName(c))+'</span>').join('')+'</div>'+
+     (p.sizes&&p.sizes.length?'<div><div class="lbl">'+L('उपलब्ध साइज़','Available sizes')+'</div><div class="pills">'+p.sizes.map(s=>'<span class="pill">'+esc(s)+'</span>').join('')+'</div></div>':'')+
+     (p.desc?'<div><div class="lbl">'+L('विवरण','Description')+'</div><div class="desc">'+esc(p.desc)+'</div></div>':'')+
+     '<a class="btn b-wa" href="'+waProduct(p)+'" target="_blank" rel="noopener">'+WA_SVG+' '+L('WhatsApp पर ऑर्डर करें','Order on WhatsApp')+'</a></div></div>';
+    mbox.dataset.imgs=JSON.stringify(list);
+  };
+  const mbox=$('#mbox');
+  draw(null);$('#modal').classList.add('open');document.body.style.overflow='hidden';
+  if(fb){try{const d=await fb.fs.getDoc(fb.fs.doc(fb.db,'productImages',id));if(d.exists()&&S.openId===id)draw(d.data().images||[]);}catch(e){}}
+}
+function closeModal(){$('#modal').classList.remove('open');document.body.style.overflow='';S.openId=null;}
+function closeMenu(){$('#drawer').classList.remove('open');}
+
+/* ---------- Images ---------- */
+function loadImg(src){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>rej(new Error(L('फोटो खुल नहीं पाई','Could not open photo')));i.src=src;});}
+async function shrink(srcOrFile,max,q){
+  let src=srcOrFile,url=null;
+  if(typeof srcOrFile!=='string'){url=URL.createObjectURL(srcOrFile);src=url;}
+  try{const im=await loadImg(src);const k=Math.min(1,max/Math.max(im.width,im.height));
+    const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);
+    return c.toDataURL('image/jpeg',q);}
+  finally{if(url)URL.revokeObjectURL(url);}
+}
+
+/* ---------- Admin ---------- */
+function setupGuide(){
+  const rules="rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    match /{document=**} {\n      allow read: if true;\n      allow write: if request.auth != null\n        && request.auth.token.email == \"YOUR-EMAIL@gmail.com\";\n    }\n  }\n}";
+  return '<div class="panel"><h2>⚙️ '+L('Setup Guide – एक बार का काम','Setup Guide – one-time')+'</h2>'+
+  '<div class="note">'+L('स्टोर अभी Firebase से जुड़ा नहीं है। नीचे के स्टेप पूरे करें (सब कुछ फोन से हो जाएगा, free है, कार्ड नहीं चाहिए)।','The store is not connected to Firebase. Follow these steps (all doable from your phone, free, no card needed).')+'</div>'+
+  '<ol class="steps"><li><b>Firebase Project:</b> <code>console.firebase.google.com</code> → Add project → नाम <code>jmb-vastralaya</code> → Analytics बंद → Create.</li>'+
+  '<li><b>Web App:</b> Project Overview में <code>&lt;/&gt;</code> (Web) आइकन → नाम डालें → Register. जो <code>firebaseConfig</code> दिखे उसकी 4 values (apiKey, authDomain, projectId, appId) कॉपी करें और <code>index.html</code> में ऊपर <code>FIREBASE_CONFIG</code> में पेस्ट करें।</li>'+
+  '<li><b>Login:</b> Build → Authentication → Get started → <b>Email/Password</b> चालू करें → Users → Add user: अपनी Email और मजबूत Password बनाएं। यही आपका Admin login है।</li>'+
+  '<li><b>Database:</b> Build → Firestore Database → Create database → Production mode → location <code>asia-south1</code> (Mumbai) → Enable.</li>'+
+  '<li><b>Rules:</b> Firestore → Rules टैब में यह पेस्ट करें (YOUR-EMAIL अपनी Email से बदलें) → Publish. इससे सिर्फ आप ही प्रोडक्ट बदल पाएंगे:<pre class="code" id="rules">'+esc(rules)+'</pre><button class="btn sm b-ghost" data-act="copyRules">'+L('Rules कॉपी करें','Copy rules')+'</button></li>'+
+  '<li><b>Website चालू करें:</b> <code>index.html</code> को GitHub Pages / Netlify / Cloudflare Pages पर अपलोड करें।</li>'+
+  '<li><b>जरूरी:</b> Firebase → Authentication → Settings → <b>Authorized domains</b> में अपनी वेबसाइट का domain (जैसे <code>yourname.github.io</code>) जोड़ें, वरना login नहीं चलेगा।</li>'+
+  '<li>फिर इसी पेज पर Email/Password से login करें → <b>"डिफ़ॉल्ट कैटेगरी जोड़ें"</b> दबाएं → प्रोडक्ट जोड़ना शुरू करें।</li></ol></div>';
+}
+function adminView(){
+  if(!configured)return '<div class="wrap adm"><h2 style="font-family:\'Noto Serif Devanagari\',serif;color:var(--maroon);margin-bottom:12px">🔐 Admin</h2>'+setupGuide()+'</div>';
+  if(!S.authReady)return '<div class="spin">'+L('लोड हो रहा है…','Loading…')+'</div>';
+  if(!S.user)return '<div class="wrap adm" style="max-width:460px"><div class="panel"><h2>🔐 Admin Login</h2><form class="f" id="loginForm">'+
+    '<label>Email<input type="email" id="lem" autocomplete="username" required></label><label>Password<input type="password" id="lpw" autocomplete="current-password" required></label>'+
+    '<div id="lerr"></div><button class="btn b-mar" type="submit" id="lbtn">'+L('लॉगिन','Login')+'</button>'+
+    '<button type="button" class="btn sm b-ghost" data-act="reset">'+L('Password भूल गए?','Forgot password?')+'</button></form></div></div>';
+  let h='<div class="wrap adm"><div class="sh"><h2>🛠 Admin Dashboard</h2><button class="btn sm b-ghost" data-act="logout">'+L('लॉगआउट','Logout')+'</button></div>'+
+   '<div class="tabs"><button class="tab'+(S.adminTab==='products'?' on':'')+'" data-tab="products">👕 '+L('प्रोडक्ट','Products')+' ('+S.products.length+')</button>'+
+   '<button class="tab'+(S.adminTab==='cats'?' on':'')+'" data-tab="cats">🗂 '+L('कैटेगरी','Categories')+' ('+S.cats.length+')</button></div>';
+  if(S.loadErr)h+='<div class="note err" style="margin-bottom:12px">⚠️ '+esc(S.loadErr)+'</div>';
+  h+=S.adminTab==='products'?(S.form?productForm():productList()):catsPanel();
+  return h+'</div>';
+}
+function productList(){
+  const q=S.adminQ.toLowerCase();
+  const list=newest().filter(p=>!q||p.name.toLowerCase().includes(q));
+  return '<div class="panel"><div class="btns" style="margin-bottom:12px"><button class="btn b-mar" data-act="newProduct">＋ '+L('नया प्रोडक्ट जोड़ें','Add New Product')+'</button></div>'+
+   '<input type="text" id="aq" value="'+esc(S.adminQ)+'" placeholder="🔍 '+L('खोजें…','Search…')+'" style="width:100%;padding:11px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:6px">'+
+   '<div id="alist">'+adminRows(list)+'</div></div>';
+}
+function adminRows(list){
+  if(!list.length)return '<div class="empty"><b>'+L('अभी कोई प्रोडक्ट नहीं','No products yet')+'</b>'+L('"नया प्रोडक्ट जोड़ें" दबाकर शुरू करें।','Tap "Add New Product" to start.')+'</div>';
+  return list.map(p=>'<div class="lr">'+(p.thumb?'<img src="'+esc(p.thumb)+'" alt="">':'<div class="nt"></div>')+
+   '<div class="meta"><b>'+esc(p.name)+'</b><span>'+(p.status==='out'?L('स्टॉक में नहीं','Out of stock'):L('उपलब्ध','In stock'))+(p.featured?' · ⭐':'')+'</span></div>'+
+   '<div class="pe"><span>₹</span><input type="number" inputmode="decimal" min="0" value="'+esc(p.price)+'" id="pr_'+esc(p.id)+'"><button class="btn sm b-ghost" data-saveprice="'+esc(p.id)+'">'+L('सेव','Save')+'</button></div>'+
+   '<div class="acts"><button class="btn sm b-ghost" data-edit="'+esc(p.id)+'">✏️ '+L('बदलें','Edit')+'</button><button class="btn sm b-red" data-del="'+esc(p.id)+'">🗑</button></div></div>').join('');
+}
+function softAdmin(){const el=$('#alist');if(el&&S.adminTab==='products'&&!S.form){const q=S.adminQ.toLowerCase();el.innerHTML=adminRows(newest().filter(p=>!q||p.name.toLowerCase().includes(q)));}
+  const t=document.querySelectorAll('.tab');if(t[0])t[0].textContent='👕 '+L('प्रोडक्ट','Products')+' ('+S.products.length+')';if(t[1])t[1].textContent='🗂 '+L('कैटेगरी','Categories')+' ('+S.cats.length+')';}
+function productForm(){
+  const f=S.form;
+  const sizeSet=new Set(f.sizes);
+  const preset=SIZE_GROUPS.flat();
+  const extra=f.sizes.filter(s=>!preset.includes(s));
+  return '<div class="panel"><h3>'+(f.id?L('प्रोडक्ट बदलें','Edit Product'):L('नया प्रोडक्ट','New Product'))+'</h3><form class="f" id="pform">'+
+   '<label>'+L('प्रोडक्ट का नाम *','Product Name *')+'<input type="text" id="f_name" value="'+esc(f.name)+'" required maxlength="120"></label>'+
+   '<div class="row2"><label>'+L('कीमत (₹) *','Price (₹) *')+'<input type="number" inputmode="decimal" min="0" step="any" id="f_price" value="'+esc(f.price)+'" required></label>'+
+   '<label>'+L('उपलब्धता','Availability')+'<select id="f_status"><option value="in"'+(f.status!=='out'?' selected':'')+'>'+L('उपलब्ध (In stock)','In stock')+'</option><option value="out"'+(f.status==='out'?' selected':'')+'>'+L('स्टॉक में नहीं (Out of stock)','Out of stock')+'</option></select></label></div>'+
+   '<label>'+L('विवरण','Description')+'<textarea id="f_desc" rows="4" maxlength="1500">'+esc(f.desc)+'</textarea></label>'+
+   '<div><div class="lbl">'+L('फोटो (अधिकतम 3, पहली फोटो मुख्य होगी)','Photos (max 3, first is main)')+'</div><div class="imgs">'+
+   f.images.map((s,i)=>'<div class="im"><img src="'+esc(s)+'" alt="">'+(i===0?'<i>'+L('मुख्य','Main')+'</i>':'')+'<button type="button" data-rmimg="'+i+'">✕</button></div>').join('')+
+   (f.images.length<3?'<label class="add"><input type="file" id="f_files" accept="image/*" multiple hidden><div><b>＋</b>'+L('गैलरी से<br>फोटो चुनें','Choose from<br>gallery')+'</div></label>':'')+'</div></div>'+
+   '<div><div class="lbl">'+L('कैटेगरी चुनें','Categories')+'</div>'+(S.cats.length?'<div class="pick">'+S.cats.map(c=>'<span class="chip'+(f.cats.includes(c.id)?' on':'')+'" data-pc="'+esc(c.id)+'">'+esc(catName(c))+'</span>').join('')+'</div>':'<div class="note">'+L('पहले "कैटेगरी" टैब में कैटेगरी जोड़ें।','Add categories first in the Categories tab.')+'</div>')+'</div>'+
+   '<div><div class="lbl">'+L('उपलब्ध साइज़','Available sizes')+'</div>'+
+   SIZE_GROUPS.map(g=>'<div class="pick" style="margin-bottom:8px">'+g.map(s=>'<span class="chip'+(sizeSet.has(s)?' on':'')+'" data-ps="'+esc(s)+'">'+esc(s)+'</span>').join('')+'</div>').join('')+
+   '<input type="text" id="f_xsz" placeholder="'+L('दूसरे साइज़ (comma से अलग करें)','Other sizes (comma separated)')+'" value="'+esc(extra.join(', '))+'"></div>'+
+   '<label class="chk"><input type="checkbox" id="f_feat"'+(f.featured?' checked':'')+'> ⭐ '+L('होमपेज पर "खास प्रोडक्ट" में दिखाएं','Show in Featured on homepage')+'</label>'+
+   '<div id="ferr"></div><div class="btns"><button class="btn b-mar" type="submit" id="fsave">💾 '+L('सेव करें','Save')+'</button><button type="button" class="btn b-ghost" data-act="cancelForm">'+L('रद्द करें','Cancel')+'</button></div></form></div>';
+}
+function catsPanel(){
+  const none=!S.cats.length;
+  return '<div class="panel"><h3>'+L('नई कैटेगरी जोड़ें','Add Category')+'</h3><form class="f" id="cform"><div class="row2"><label>'+L('हिंदी नाम','Hindi name')+'<input type="text" id="c_hi" placeholder="जैसे: साड़ी" maxlength="60"></label>'+
+   '<label>English name<input type="text" id="c_en" placeholder="e.g. Sarees" maxlength="60"></label></div><button class="btn b-mar" type="submit">＋ '+L('कैटेगरी जोड़ें','Add Category')+'</button></form>'+
+   (none?'<div class="note" style="margin-top:12px">'+L('अभी कोई कैटेगरी नहीं है।','No categories yet.')+'</div>':'')+
+   '<div style="margin-top:12px"><button class="btn sm b-ghost" data-act="seedCats">⚡ '+L('डिफ़ॉल्ट 10 कैटेगरी जोड़ें (Men, Women, Kids, Jeans…)','Add default 10 categories (Men, Women, Kids, Jeans…)')+'</button></div></div>'+
+   '<div class="panel"><h3>'+L('आपकी कैटेगरी','Your categories')+'</h3>'+(S.cats.length?S.cats.map(c=>'<div class="lr"><div class="meta"><b>'+esc(c.nameHi||'')+'</b><span>'+esc(c.nameEn||'')+' · '+prodsIn(c.id).length+' '+L('प्रोडक्ट','products')+'</span></div>'+
+   '<div class="acts"><button class="btn sm b-ghost" data-ecat="'+esc(c.id)+'">✏️ '+L('नाम बदलें','Rename')+'</button><button class="btn sm b-red" data-dcat="'+esc(c.id)+'">🗑</button></div></div>').join(''):'<div class="spin">—</div>')+'</div>';
+}
+const blankForm=()=>({id:null,name:'',price:'',desc:'',status:'in',featured:false,images:[],cats:[],sizes:[],createdAt:null});
+
+async function loadFormFromProduct(id){
+  const p=S.products.find(x=>x.id===id);if(!p)return;
+  S.form={id,name:p.name,price:p.price,desc:p.desc||'',status:p.status||'in',featured:!!p.featured,images:[],cats:(p.cats||[]).slice(),sizes:(p.sizes||[]).slice(),createdAt:p.createdAt||Date.now()};
+  S.adminTab='products';render();
+  try{const d=await fb.fs.getDoc(fb.fs.doc(fb.db,'productImages',id));if(d.exists()&&S.form&&S.form.id===id){S.form.images=d.data().images||[];keepFormText();render();}}
+  catch(e){toast(errMsg(e),true);}
+}
+function keepFormText(){const f=S.form;if(!f||!$('#f_name'))return;f.name=$('#f_name').value;f.price=$('#f_price').value;f.desc=$('#f_desc').value;f.status=$('#f_status').value;f.featured=$('#f_feat').checked;}
+
+async function saveProduct(){
+  const f=S.form;keepFormText();
+  const err=$('#ferr');err.innerHTML='';
+  const name=f.name.trim(),price=Number(f.price);
+  if(!name){err.innerHTML='<div class="note err">'+L('प्रोडक्ट का नाम लिखें।','Enter product name.')+'</div>';return;}
+  if(!(price>=0)||f.price===''){err.innerHTML='<div class="note err">'+L('सही कीमत लिखें।','Enter a valid price.')+'</div>';return;}
+  const x=$('#f_xsz').value.split(',').map(s=>s.trim()).filter(Boolean);
+  const preset=SIZE_GROUPS.flat();
+  const sizes=f.sizes.filter(s=>preset.includes(s)).concat(x.filter(s=>!preset.includes(s)));
+  const btn=$('#fsave');btn.disabled=true;btn.textContent=L('सेव हो रहा है…','Saving…');
+  try{
+    const {fs,db}=fb;
+    const id=f.id||fs.doc(fs.collection(db,'products')).id;
+    const total=f.images.reduce((a,s)=>a+s.length,0);
+    if(total>850000)throw new Error(L('फोटो बहुत भारी हैं। कम फोटो चुनें।','Photos are too large. Use fewer photos.'));
+    const thumb=f.images[0]?await shrink(f.images[0],360,.7):'';
+    const b=fs.writeBatch(db);
+    b.set(fs.doc(db,'products',id),{name,price,desc:f.desc.trim(),status:f.status,featured:f.featured,cats:f.cats,sizes,thumb,createdAt:f.createdAt||Date.now(),updatedAt:Date.now()});
+    b.set(fs.doc(db,'productImages',id),{images:f.images});
+    await b.commit();
+    S.form=null;render();toast('✅ '+L('प्रोडक्ट सेव हो गया','Product saved'));
+  }catch(e){btn.disabled=false;btn.textContent='💾 '+L('सेव करें','Save');err.innerHTML='<div class="note err">⚠️ '+esc(errMsg(e))+'</div>';}
+}
+
+function bindAdmin(){
+  if(!configured||!S.user){
+    const lf=$('#loginForm');
+    if(lf)lf.addEventListener('submit',async e=>{e.preventDefault();const b=$('#lbtn');b.disabled=true;$('#lerr').innerHTML='';
+      try{await fb.au.signInWithEmailAndPassword(fb.auth,$('#lem').value.trim(),$('#lpw').value);}
+      catch(er){b.disabled=false;$('#lerr').innerHTML='<div class="note err">⚠️ '+esc(errMsg(er))+'</div>';}});
+    return;
+  }
+  const aq=$('#aq');if(aq)aq.addEventListener('input',()=>{S.adminQ=aq.value;softAdmin();});
+  const pf=$('#pform');if(pf){
+    pf.addEventListener('submit',e=>{e.preventDefault();saveProduct();});
+    const fi=$('#f_files');if(fi)fi.addEventListener('change',async()=>{
+      keepFormText();const files=[...fi.files].slice(0,3-S.form.images.length);
+      if(!files.length)return;toast(L('फोटो तैयार हो रही है…','Preparing photos…'));
+      try{for(const file of files){S.form.images.push(await shrink(file,800,.72));}}catch(e){toast(errMsg(e),true);}
+      render();});
+  }
+  const cf=$('#cform');if(cf)cf.addEventListener('submit',async e=>{e.preventDefault();
+    const hi=$('#c_hi').value.trim(),en=$('#c_en').value.trim();
+    if(!hi&&!en){toast(L('कैटेगरी का नाम लिखें','Enter a category name'),true);return;}
+    let id=(en||'c').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||('c'+Date.now());
+    if(catById(id))id+='-'+Date.now().toString(36);
+    try{await fb.fs.setDoc(fb.fs.doc(fb.db,'categories',id),{nameHi:hi||en,nameEn:en||hi,order:Date.now()});toast('✅ '+L('कैटेगरी जुड़ गई','Category added'));$('#c_hi').value='';$('#c_en').value='';}
+    catch(er){toast(errMsg(er),true);}});
+}
+
+/* ---------- Global click handling ---------- */
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('[data-act],[data-open],[data-tab],[data-edit],[data-del],[data-saveprice],[data-pc],[data-ps],[data-rmimg],[data-ecat],[data-dcat],[data-th]');
+  if(!t)return;
+  const d=t.dataset;
+  if(d.open){openProduct(d.open);return;}
+  if(d.th!==undefined){const imgs=JSON.parse($('#mbox').dataset.imgs||'[]');const big=$('#bigimg');if(big&&imgs[d.th]){big.src=imgs[d.th];document.querySelectorAll('.gal .th img').forEach((i,k)=>i.classList.toggle('on',k==d.th));}return;}
+  if(d.tab){S.adminTab=d.tab;S.form=null;render();return;}
+  if(d.edit){loadFormFromProduct(d.edit);return;}
+  if(d.pc){keepFormText();const a=S.form.cats,i=a.indexOf(d.pc);i<0?a.push(d.pc):a.splice(i,1);t.classList.toggle('on');return;}
+  if(d.ps){const a=S.form.sizes,i=a.indexOf(d.ps);i<0?a.push(d.ps):a.splice(i,1);t.classList.toggle('on');return;}
+  if(d.rmimg!==undefined){keepFormText();S.form.images.splice(+d.rmimg,1);render();return;}
+  if(d.saveprice){const id=d.saveprice,v=$('#pr_'+id).value;if(v===''||!(Number(v)>=0)){toast(L('सही कीमत लिखें','Enter a valid price'),true);return;}
+    try{await fb.fs.updateDoc(fb.fs.doc(fb.db,'products',id),{price:Number(v),updatedAt:Date.now()});toast('✅ '+L('कीमत बदल गई','Price updated'));}catch(er){toast(errMsg(er),true);}return;}
+  if(d.del){const p=S.products.find(x=>x.id===d.del);if(!confirm(L('"'+(p&&p.name)+'" हमेशा के लिए हटाएं?','Delete "'+(p&&p.name)+'" permanently?')))return;
+    try{const b=fb.fs.writeBatch(fb.db);b.delete(fb.fs.doc(fb.db,'products',d.del));b.delete(fb.fs.doc(fb.db,'productImages',d.del));await b.commit();toast('🗑 '+L('प्रोडक्ट हट गया','Product deleted'));}catch(er){toast(errMsg(er),true);}return;}
+  if(d.ecat){const c=catById(d.ecat);const hi=prompt(L('हिंदी नाम','Hindi name'),c.nameHi||'');if(hi===null)return;const en=prompt('English name',c.nameEn||'');if(en===null)return;
+    try{await fb.fs.updateDoc(fb.fs.doc(fb.db,'categories',d.ecat),{nameHi:hi.trim()||en.trim(),nameEn:en.trim()||hi.trim()});toast('✅ '+L('नाम बदल गया','Renamed'));}catch(er){toast(errMsg(er),true);}return;}
+  if(d.dcat){const c=catById(d.dcat);const n=prodsIn(d.dcat).length;
+    if(!confirm(L('"'+(c.nameHi||c.nameEn)+'" कैटेगरी हटाएं?'+(n?' ('+n+' प्रोडक्ट इसमें हैं, वे हटेंगे नहीं)':''),'Delete category "'+(c.nameEn||c.nameHi)+'"?'+(n?' ('+n+' products use it; they will not be deleted)':''))))return;
+    try{await fb.fs.deleteDoc(fb.fs.doc(fb.db,'categories',d.dcat));toast('🗑 '+L('कैटेगरी हट गई','Category deleted'));}catch(er){toast(errMsg(er),true);}return;}
+  switch(d.act){
+    case 'lang':S.lang=S.lang==='hi'?'en':'hi';localStorage.setItem('jmb_lang',S.lang);if(S.form)keepFormText();render();break;
+    case 'menu':$('#drawer').classList.add('open');break;
+    case 'closeMenu':closeMenu();break;
+    case 'closeModal':closeModal();break;
+    case 'newProduct':S.form=blankForm();render();window.scrollTo(0,0);break;
+    case 'cancelForm':S.form=null;render();break;
+    case 'logout':await fb.au.signOut(fb.auth);S.form=null;break;
+    case 'reset':{const em=$('#lem').value.trim();if(!em){toast(L('पहले ऊपर Email लिखें','Type your email first'),true);break;}
+      try{await fb.au.sendPasswordResetEmail(fb.auth,em);toast('✅ '+L('Reset link Email पर भेज दिया','Reset link sent to your email'));}catch(er){toast(errMsg(er),true);}break;}
+    case 'seedCats':{try{const b=fb.fs.writeBatch(fb.db);DEFAULT_CATS.forEach((c,i)=>{if(!catById(c[0]))b.set(fb.fs.doc(fb.db,'categories',c[0]),{nameHi:c[1],nameEn:c[2],order:i});});await b.commit();toast('✅ '+L('कैटेगरी जुड़ गईं','Categories added'));}catch(er){toast(errMsg(er),true);}break;}
+    case 'copyRules':{const r=$('#rules').textContent;try{await navigator.clipboard.writeText(r);toast('✅ '+L('कॉपी हो गया','Copied'));}catch(er){toast(L('कॉपी नहीं हुआ – टेक्स्ट दबाकर चुनें','Copy failed – long-press the text'),true);}break;}
+  }
+});
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+route();
+initFB();
+})();
+</script>
+</body>
+</html>
